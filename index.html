@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kubera Honda · Voice desk</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap top"><div class="brand"><svg width="38" height="38" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#d9223c"/><path stroke="white" stroke-width="3.2" stroke-linecap="round" d="M9 18v4m5-10v16m6-20v24m6-19v14m5-10v6"/></svg>Kubera Honda</div>
+<nav><button data-page="desk" class="selected">Voice test</button><button data-page="records">Responses <span id="count">0</span></button><button data-page="script">Script</button></nav><div class="local">Browser demo</div></div></header>
+<main class="wrap"><div class="sync" role="status"><span id="sync">Loading the survey…</span></div>
+<section id="desk"><div class="intro"><div><h1>Try a Tanglish call</h1><p>Practice with sample answers. No phone calls are made.</p></div><button class="light" id="settings">Voice settings</button></div>
+<div class="grid"><div class="panel">
+<div class="stage"><div class="stagebar"><span><i></i><span id="status">Ready for a test</span></span><span id="time">00:00</span></div>
+<svg class="wave" viewBox="0 0 640 102" preserveAspectRatio="none" aria-hidden="true" id="waves"></svg>
+<div class="stagebar foot"><span>தமிழ் + English</span><span id="voiceName">Checking voice</span></div></div>
+<div class="body"><div class="row"><b id="topic">Greeting</b><button class="text" id="replay">Play greeting</button></div>
+<div id="prompt" lang="ta" aria-live="polite"></div><p id="latin"></p><div id="notice" role="status"></div>
+<div id="startbar"><button disabled id="talk" class="red">Start voice test</button><button class="light" disabled id="begin">Tap or type</button><button id="trial" class="text">Test “Honda model”</button></div>
+<p id="lastHeard" hidden></p><form id="reply" hidden>
+<div class="row" id="livebar"><button type="button" id="auto" class="text">Enable hands-free</button><button type="button" class="hang" id="end">End call</button></div><div id="choices"></div>
+<div class="inputs"><button type="button" class="light" id="mic" aria-label="Speak a reply">Mic</button><input id="answer" maxlength="800" placeholder="Type a reply in Tamil or English" aria-label="Reply" autocomplete="off"><button class="red">Send</button></div>
+<div class="row controls"><button type="button" class="text" id="skip">Skip question</button></div></form>
+</div></div>
+<aside class="panel"><div class="row"><h2>Call flow</h2><small id="step">8 topics</small></div><ol id="steps"></ol><div class="hint">Questions 5 and 6 adapt to the visitor’s answer. A test never dials a customer.</div></aside>
+</div><p class="privacy">Hands-free mode listens after each prompt and submits what it hears. Use sample answers only. Responses stay in this browser. Export them before clearing browser data. Microphone replies may be processed by your browser’s speech service.</p></section>
+<section id="records" hidden><div class="intro"><div><h1>Test responses</h1><p>Only tests from this browser appear here. Open a row to review the answers.</p></div><button id="reload" class="light">Refresh</button><button id="export" class="red">Export Excel</button></div><div class="panel body" id="results"></div><button class="text" id="clear">Delete test history</button></section>
+<section id="script" hidden><div class="intro"><div><h1>Tamil call script</h1><p>Eight topics in the order the assistant asks them.</p></div></div><div class="panel body" id="lines"></div></section>
+</main>
+<dialog id="prefs"><h2>Voice settings</h2><p>Tanglish uses your device’s Tamil and English voices. Choose a female Tamil voice and listen to the sample first. The earlier recorded script is available separately.</p><label for="voices">Tamil voice</label><select id="voices"></select><p id="support"></p><label for="english">English pronunciation</label><select id="english"></select><label for="speed">Speaking speed</label><select id="speed"><option value="0.92">Natural</option><option value="0.8">Slower</option><option value="1.03">Faster</option></select><label for="language">Microphone language</label><select id="language"><option value="ta-IN">Tamil (India)</option><option value="en-IN">English (India)</option></select>
+<p id="sample" role="status"></p><div class="row"><button class="light" id="preview">Play sample</button><button class="red" id="done">Done</button></div></dialog>
+<script src="excel.js"></script><script src="app.js"></script></html>
